@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nutrición</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="main-header">
+        <div class="logo">
+            <img src="AVP.png" alt="Logo AVP" class="logo-img">
+            <span class="logo-mark">AVP</span>
+            <span class="logo-text">Salud y Bienestar</span>
+        </div>
+    <nav class="main-nav">
+        <button class="nav-toggle" aria-label="Abrir menú">
+            ☰
+        </button>
+        <ul class="nav-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="Nutricion.html" class="active">Nutrición</a></li>
+            <li><a href="Ejercicio.html">Ejercicio</a></li>
+            <li><a href="Salud Mental.html">Salud mental</a></li>
+            <li><a href="Prevencion.html">Prevención</a></li>
+            <li><a href="Salud Digital.html">Salud digital</a></li>
+            <li><a href="Contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="page-header">
+        <h1>Nutrición y Alimentación Saludable</h1>
+        <p>
+            Una alimentación equilibrada es clave para prevenir enfermedades crónicas como diabetes tipo 2,
+            hipertensión y obesidad.Se basa en variedad,moderación y calidad de los alimentos.
+        </p>
+    </section>
+
+    <section class="page-grid">
+        <article class="page-card">
+            <h2>Principios Básicos De Una Dieta Equilibrada</h2>
+            <p>
+                Una alimentación saludable incluye frutas, verduras,cereales integrales,leguminosas,grasas saludables
+                y fuentes adecuadas de proteína. Se recomienda reducir el consumo de azúcares añadidos,grasas trans,sal
+                en exceso y alimentos ultraprocesados.
+            </p>
+            <p>
+                La distribución de macronutrientes suele centrarse en carbohidratos complejos, proteínas de buena calidad
+                (vegetales o animales) y grasas insaturadas la hidratación también es fundamental el agua debe ser la
+                bebida principal en el día a día.
+            </p>
+
+            <div class="gallery">
+                <div class="gallery-item">
+                    <img src="https://www.recetasnestle.com.mx/sites/default/files/inline-images/plato-de-ensalada-comida-con-verdura.jpg"
+                         alt="Plato con verduras frescas">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW2H8kcsv7SU_57OmEszbgY-3Vivk37-tvkA&s"
+                         alt="Mesa con alimentos saludables">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://thumbs.dreamstime.com/b/frutas-variadas-sobre-una-mesa-de-madera-en-un-huerto-numerosos-frutos-el-ciruelas-cerezo-sand%C3%ADa-y-manzanas-d%C3%ADa-soleado-232156153.jpg"
+                         alt="Frutas variadas sobre una mesa">
+                 </div>
+            </div>
+        </article>
+        <div class="page-media">
+            <img src="https://thumbs.dreamstime.com/b/mujer-nutricionista-presentando-alimentaci%C3%B3n-diet%C3%A9tica-saludable-presenta-dieta-alimentos-de-frutas-y-verduras-para-el-control-216457053.jpg"
+                 alt="Nutricionista mostrando una dieta saludable">
+        </div>
+    </section>
+
+    <section class="page-grid">
+        <article class="page-card">
+            <h2>Nutrición y Control De Peso</h2>
+            <p>
+                El control de peso saludable no se trata solo de calorías,sino de patrones de alimentación sostenibles.
+                Se recomienda priorizar alimentos con alta densidad de nutrientes y baja densidad energética:
+                frutas,verduras,leguminosas y cereales integrales.
+            </p>
+            <p>
+                Dormir bien,manejar el estrés y mantenerse activo complementan una buena alimentación la combinación
+                de estos factores ayuda a regular apetito,metabolismo y niveles de energía a lo largo del día.
+            </p>
+        </article>
+
+        <article class="page-card">
+            <h2>Video Recomendado</h2>
+            <p>
+                Este video explica de forma sencilla cómo estructurar un plato saludable y qué porciones considerar para
+                cada grupo de alimentos.
+            </p>
+            <div class="page-media">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/gRVfxdLG2RM?si=yg1rR1J4a3GJ4mBt" title="YouTube video player" frameborder="0" 
+                        allowfullscreen></iframe>
+            </div>
+        </article>
+    </section>
+
+    <div class="back-home">
+        <a href="index.html" class="btn-secondary">← Volver al inicio</a>
+    </div>
+</main>
+
+<footer class="main-footer">
+    <div class="footer-links">
+ <a href="https://www.choosemyplate.gov/" target="_blank" rel="noopener noreferrer">MyPlate</a>
+    </div>
+<p>Todos los derechos reservados: Armando Valera Paulino</p>
+</footer>
+
+<script>
+    const navToggle = document.querySelector('.nav-toggle');
+    const navLinks = document.querySelector('.nav-links');
+
+    navToggle.addEventListener('click', () => {
+        navLinks.classList.toggle('nav-open');
+    });
+</script>
+</body>
+</html>

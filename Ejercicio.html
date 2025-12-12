@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="main-header">
+    <div class="logo">
+            <img src="AVP.png" alt="Logo AVP" class="logo-img">
+            <span class="logo-mark">AVP</span>
+            <span class="logo-text">Salud y Bienestar</span>
+    </div>
+    <nav class="main-nav">
+        <button class="nav-toggle" aria-label="Abrir menú">
+            ☰
+        </button>
+        <ul class="nav-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="Nutricion.html">Nutrición</a></li>
+            <li><a href="Ejercicio.html" class="active">Ejercicio</a></li>
+            <li><a href="Salud Mental.html">Salud mental</a></li>
+            <li><a href="Prevencion.html">Prevención</a></li>
+            <li><a href="Salud Digital.html">Salud digital</a></li>
+            <li><a href="Contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="page-header">
+        <h1>Actividad Física y Ejercicio</h1>
+        <p>
+            La Organización Mundial de la Salud recomienda al menos 150 minutos de actividad física moderada
+            a la semana en adulto el ejercicio reduce el riesgo de enfermedades cardiovasculares,diabetes
+            y mejora el bienestar mental.
+        </p>
+    </section>
+
+    <section class="page-grid">
+        <article class="page-card">
+            <h2>Tipos De Ejercicio Recomendados</h2>
+            <p>
+                Se recomienda combinar ejercicio aeróbico (caminar,correr,nadar,bicicleta)con ejercicios de
+                fuerza(peso corporal,pesas,bandas elásticas) y trabajo de movilidad y flexibilidad.
+            </p>
+            <p>
+                Iniciar de manera progresiva es clave para personas sedentarias,comenzar con caminatas cortas
+                e incrementar el tiempo y la intensidad gradualmente reduce el riesgo de lesiones y mejora la adherencia.
+            </p>
+            <div class="gallery">
+                <div class="gallery-item">
+                    <img src="https://previews.123rf.com/images/epicstockmedia/epicstockmedia1401/epicstockmedia140100246/25446671-athletic-fit-young-woman-jogging-running-outdoors-early-morning-in-park.jpg"
+                         alt="Personas corriendo al aire libre">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDEzfHx8ZW58MHx8fHx8"
+                         alt="Mujer levantando pesas en un gimnasio">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://media.glamour.mx/photos/642c5305347cb2132003b34a/16:9/w_2560%2Cc_limit/yoga_y_estiramientos_diferencias.jpg"
+                         alt="Personas haciendo yoga">
+                </div>
+            </div>
+        </article>
+
+        <div class="page-media">
+            <img src="https://e01-phantom-elmundo.uecdn.es/4308c35bb87215dc82e9d92806307f35/resize/1200/f/webp/assets/multimedia/imagenes/2021/09/17/16318840770755.jpg"
+                 alt="Persona estirando antes de hacer ejercicio">
+        </div>
+    </section>
+
+    <section class="page-grid">
+        <article class="page-card">
+            <h2>Beneficios para la salud</h2>
+            <p>
+                El ejercicio regular mejora la presión arterial,el perfil de lípidos en sangre,la sensibilidad
+                a la insulina y la función pulmonar también se asocia con menor riesgo de depresión y ansiedad.
+            </p>
+            <p>
+                La actividad física también favorece la salud ósea y muscular,especialmente importante en la infancia,
+                adolescencia y en la prevención de la sarcopenia en adultos mayores.
+            </p>
+            </div>
+        </article>
+
+        <article class="page-card">
+            <h2>Video Recomendado</h2>
+            <p>
+                Una rutina básica de cuerpo completo pensada para principiantes,sin necesidad de equipo especial,
+                que puede realizarse en casa.
+            </p>
+            <div class="page-media">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/A5wqXRv0DIQ?si=GtFukNDuWxxVtaxP" title="YouTube video player" frameborder="0"></iframe>
+            </div>
+        </article>
+    </section>
+
+    <div class="back-home">
+        <a href="index.html" class="btn-secondary">← Volver al inicio</a>
+    </div>
+</main>
+
+<footer class="main-footer">
+    <div class="footer-links">
+      <a href="https://www.who.int/health-topics/digital-health" target="_blank" rel="noopener noreferrer">CDC</a>
+    </div>
+    <p>Todos los derechos reservados: Armando Valera Paulino</p>
+</footer>
+
+<script>
+    const navToggle = document.querySelector('.nav-toggle');
+    const navLinks = document.querySelector('.nav-links');
+
+    navToggle.addEventListener('click', () => {
+        navLinks.classList.toggle('nav-open');
+    });
+</script>
+</body>
+</html>

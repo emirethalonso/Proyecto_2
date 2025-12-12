@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salud Mental</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="main-header">
+        <div class="logo">
+            <img src="AVP.png" alt="Logo AVP" class="logo-img">
+            <span class="logo-mark">AVP</span>
+            <span class="logo-text">Salud y Bienestar</span>
+        </div>
+    <nav class="main-nav">
+        <button class="nav-toggle" aria-label="Abrir menú">
+            ☰
+        </button>
+        <ul class="nav-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="Nutricion.html">Nutrición</a></li>
+            <li><a href="Ejercicio.html">Ejercicio</a></li>
+            <li><a href="Salud Mental.html">Salud Mental</a></li>
+            <li><a href="Prevencion.html">Prevención</a></li>
+            <li><a href="Salud Digital.html">Salud Digital</a></li>
+            <li><a href="Contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="page-header">
+        <h1>Salud Mental y Bienestar Emocional</h1>
+        <p>
+            La salud mental es parte integral de la salud general incluye cómo pensamos,sentimos y actuamos
+            en nuestra vida diaria cuidarla es tan importante como cuidar el cuerpo.
+        </p>
+    </section>
+
+    <section class="page-grid">
+        <article class="page-card">
+            <h2>Manejo Del Estrés y Autocuidado</h2>
+            <p>
+                El estrés prolongado puede afectar la presión arterial,el sueño,la digestión y el sistema inmunológico,técnicas como la respiración profunda, la meditación, la escritura y el ejercicio moderado ayudan a regularlo.
+            </p>
+            <p>
+                El autocuidado incluye establecer límites,descansar adecuadamente,mantener conexiones sociales y dedicar tiempo a actividades que resulten significativas y placenteras.
+            </p>
+            <div class="gallery">
+                <div class="gallery-item">
+                    <img src="https://static.vecteezy.com/system/resources/previews/046/998/688/non_2x/woman-meditating-outdoors-by-lake-sunset-photo.jpg"
+                         alt="Persona meditando al aire libre">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://img.freepik.com/fotos-premium/tiempo-relajarse-libro-taza-cafe-recien-hecho-galleta-casera_761147-907.jpg"
+                         alt="Taza de té y libro para relajarse">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://cms-b-assets.familysearch.org/dims4/default/46ef188/2147483647/strip/true/crop/750x500+0+0/resize/750x500!/format/jpg/quality/90/?url=https%3A%2F%2Ffamilysearch-brightspot.s3.amazonaws.com%2F4f%2Fda%2Fd224eb5deebf0ec5dac93a79e6c9%2Fwoman-writing-on-stairs.jpg"
+                         alt="Persona escribiendo en un diario">
+                </div>
+            </div>
+        </article>
+
+        <div class="page-media">
+            <img src="https://img.freepik.com/foto-gratis/mujer-joven-relajandose-sola-casa_23-2149029655.jpg?semt=ais_se_enriched&w=740&q=80"
+                 alt="Persona relajándose en casa">
+        </div>
+    </section>
+
+    <section class="page-grid">
+        <article class="page-card">
+            <h2>Ayuda Profesional</h2>
+            <p>
+                Cuando los síntomas de ansiedad, tristeza o desesperanza son intensos o se prolongan en el tiempo,
+                es importante buscar apoyo de profesionales de la salud mental,como psicólogos o psiquiatras.
+            </p>
+            <p>
+                Hablar con personas de confianza, mantener rutinas saludables y acudir a atención profesional
+                son pasos clave para el cuidado integral del bienestar emocional.
+            </p>
+            </div>
+        </article>
+
+        <article class="page-card">
+            <h2>Video Recomendado</h2>
+            <p>
+                Una explicación sencilla sobre la importancia de cuidar la salud mental en la vida cotidiana
+                y estrategias básicas para empezar.
+            </p>
+            <div class="page-media">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/5NYLyyKOadA?si=UHbkS5Ed99dYJ6X9" title="YouTube video player" frameborder="0" 
+                        allowfullscreen></iframe>
+            </div>
+        </article>
+    </section>
+
+    <div class="back-home">
+        <a href="index.html" class="btn-secondary">← Volver al inicio</a>
+    </div>
+</main>
+
+<footer class="main-footer">
+    <div class="footer-links">
+        <a href="https://www.who.int/es" target="_blank" rel="noopener noreferrer">OMS:Salud Mental</a>
+        <a href="https://medlineplus.gov/spanish/mentalhealth.html"
+           target="_blank" rel="noopener noreferrer">MedlinePlus</a>
+    </div>
+    <p>Todos los derechos reservados: Armando Valera Paulino</p>
+</footer>
+
+<script>
+    const navToggle = document.querySelector('.nav-toggle');
+    const navLinks = document.querySelector('.nav-links');
+
+    navToggle.addEventListener('click', () => {
+        navLinks.classList.toggle('nav-open');
+    });
+</script>
+</body>
+</html>

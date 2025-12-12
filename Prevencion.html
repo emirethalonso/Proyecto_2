@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prevencion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="main-header">
+        <div class="logo">
+            <img src="AVP.png" alt="Logo AVP" class="logo-img">
+            <span class="logo-mark">AVP</span>
+            <span class="logo-text">Salud y Bienestar</span>
+        </div>
+    <nav class="main-nav">
+        <button class="nav-toggle" aria-label="Abrir menú">
+            ☰
+        </button>
+        <ul class="nav-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="Nutricion.html">Nutrición</a></li>
+            <li><a href="Ejercicio.html">Ejercicio</a></li>
+            <li><a href="Salud Mental.html">Salud mental</a></li>
+            <li><a href="Prevencion.html">Prevención</a></li>
+            <li><a href="Salud Digital.html">Salud digital</a></li>
+            <li><a href="Contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="page-header">
+        <h1>Prevención y Habitos Saludables</h1>
+        <p>
+            La prevención es la mejor estrategia para reducir la carga de enfermedades crónicas y mejorar
+            la calidad de vida. Incluye vacunación,chequeos médicos y hábitos cotidianos saludables.
+        </p>
+    </section>
+
+    <section class="page-grid">
+        <article class="page-card">
+            <h2>Chequeos Preventivos</h2>
+            <p>
+                Dependiendo de la edad y el contexto de salud se recomiendan revisiones periódicas de presión arterial,
+                niveles de glucosa,colesterol,salud dental y visual.
+            </p>
+            <p>
+                En mujeres y hombres existen también pruebas específicas como mamografías,Papanicolaou,
+                exámenes de próstata y colonoscopias que ayudan a detectar enfermedades en etapas tempranas.
+            </p>
+                 <div class="gallery">
+                <div class="gallery-item">
+                    <img src="https://www.cdc.gov/cancer-preventing-infections/media/images/handwashing1200x675.jpg"
+                         alt="Persona lavándose las manos">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://i-cf65.ch-static.com/content/dam/cf-consumer-healthcare/bp-advil/es_CO/Article/profesional-de-la-salud-aplicando-vacuna.jpg?auto=format"
+                         alt="Profesional de salud aplicando vacuna">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://img.freepik.com/foto-gratis/mi-cama-es-mi-mejor-amiga_329181-10418.jpg?semt=ais_hybrid&w=740&q=80"
+                         alt="Persona descansando en su cama">
+                </div>
+            </div>
+        </article>
+
+        <div class="page-media">
+            <img src="https://cdn.forbes.com.mx/2020/03/Salud-Santander-uso-exclusivo-comercial-.jpg"
+                 alt="Beneficios de la salud">
+        </div>
+    </section>
+
+    <section class="page-grid">
+        <article class="page-card">
+            <h2>Hábitos Cotidianos</h2>
+            <p>
+                Mantener una rutina de sueño adecuada,evitar el tabaco,reducir el consumo de alcohol,hacer ejercicio
+                y cuidar la alimentación son hábitos fundamentales para la prevención.
+            </p>
+            <p>
+                La higiene de manos,el uso responsable de medicamentos y seguir el calendario de vacunación
+                también ayudan a reducir infecciones y complicaciones.
+            </p>
+                </div>
+            </div>
+        </article>
+
+        <article class="page-card">
+            <h2>Video Recomendado</h2>
+            <p>
+                Un resumen de medidas sencillas de prevención para la vida diaria,incluyendo alimentación,
+                actividad física y cuidado del entorno.
+            </p>
+            <div class="page-media">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/qhwyGwNj06E?si=IzQa_LqwfdeqXtJo" title="YouTube video player" frameborder="0" 
+                        allowfullscreen></iframe>
+            </div>
+        </article>
+    </section>
+
+    <div class="back-home">
+        <a href="index.html" class="btn-secondary">← Volver al inicio</a>
+    </div>
+</main>
+
+<footer class="main-footer">
+    <div class="footer-links">
+        <a href="https://www.bienestar.gob.mx/sibien/index.php/salud/13-salud/6-prevencion-de-enfermedades" target="_blank" rel="noopener noreferrer">Bienestar</a>
+    </div>
+    <p>Todos los derechos reservados: Armando Valera Paulino</p>
+</footer>
+
+<script>
+    const navToggle = document.querySelector('.nav-toggle');
+    const navLinks = document.querySelector('.nav-links');
+
+    navToggle.addEventListener('click', () => {
+        navLinks.classList.toggle('nav-open');
+    });
+</script>
+</body>
+</html>

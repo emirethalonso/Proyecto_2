@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promocion De La Salud</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="logo">
+            <img src="AVP.png" alt="Logo AVP" class="logo-img">
+            <span class="logo-mark">AVP</span>
+            <span class="logo-text">Salud y Bienestar</span>
+        </div>
+
+        <nav class="main-nav">
+            <button class="nav-toggle" aria-label="Abrir menú">
+                ☰
+            </button>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Inicio</a></li>
+                <li><a href="Nutricion.html">Nutrición</a></li>
+                <li><a href="Ejercicio.html">Ejercicio</a></li>
+                <li><a href="Salud Mental.html">Salud mental</a></li>
+                <li><a href="Prevencion.html">Prevención</a></li>
+                <li><a href="Salud Digital.html">Salud digital</a></li>
+                <li><a href="Contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Salud y Bienestar</h1>
+                <p>
+                    Un portal enfocado en nutrición,actividad física,salud mental,prevención y tecnología aplicada a la salud,
+                    con información actual,basada en evidencia y pensada para tu vida diaria.
+                </p>
+                <a href="Nutricion.html" class="btn-primary">Comenzar Por La Nutrición</a>
+            </div>
+            <div class="hero-image">
+                <img src="https://www.shutterstock.com/image-photo/happy-young-woman-cooking-tasting-260nw-2480820685.jpg"
+                     alt="Persona preparando comida saludable">
+            </div>
+        </section>
+
+        <section class="cards-grid">
+            <article class="info-card">
+                <h2>Nutrición y Alimentación Saludable</h2>
+                <p>
+                Aprende sobre macronutrientes,micronutrientes,alimentación equilibrada y cómo crear platos 
+                que apoyen tu energía y peso saludable
+                </p>
+                <a href="Nutricion.html" class="card-link">Ver más</a>
+            </article>
+
+            <article class="info-card">
+                <h2>Actividad Física y Ejercicio</h2>
+                <p>
+                    Descubre recomendaciones de tipos de ejercicio y cómo empezar de forma
+                    progresiva y segura.
+                </p>
+                <a href="Ejercicio.html" class="card-link">Ver más</a>
+            </article>
+
+            <article class="info-card">
+                <h2>Salud Mental y Bienestar Emocional</h2>
+                <p>
+                    Explora estrategias para manejar el estrés,mejorar el sueño y fomentar hábitos que cuiden
+                    tu bienestar emocional en el día a día.
+                </p>
+                <a href="Salud Mental.html" class="card-link">Ver más.</a>
+            </article>
+
+            <article class="info-card">
+                <h2>Prevención y Hábitos saludables</h2>
+                <p>
+                    Conoce la importancia de chequeos preventivos,vacunación,higiene del sueño y otros hábitos
+                    clave para mantener tu salud a largo plazo.
+                </p>
+                <a href="Prevencion.html" class="card-link">Ver más.</a>
+            </article>
+
+            <article class="info-card">
+                <h2>Salud Digital y Tecnología</h2>
+                <p>
+                    Aplicaciones móviles,dispositivos wearables,telemedicina y otras innovaciones que están
+                    transformando la forma en que cuidamos nuestra salud.
+                </p>
+                <a href="Salud Digital.html" class="card-link">Ver más.</a>
+            </article>
+        </section>
+
+        <section class="highlight">
+            <div class="highlight-content">
+                <h2>Salud Basada En Ciencia,No En Mitos</h2>
+                <p>
+                    La información de este sitio se inspira en recomendaciones de organismos internacionales como guías clínicas actuales,
+                    Siempre es importante consultar con profesionales sobre la salud para decisiones personalizadas.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div>
+            <a class="social-icon" href="https://www.instagram.com/desaludhablamos/" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a class="social-icon" href="https://www.linkedin.com/company/mas-salud-mexico/?originalSubdomain=mx" target="_blank">
+                <i class="fa-brands fa-linkedin"></i>
+            </a>
+
+            <a class="social-icon" href="https://www.imss.gob.mx/salud-en-linea/apps-sano" target="_blank">IMSS</a>
+
+            <a class="social-icon" href="Contacto.html">
+                <i class="fa-solid fa-user"></i>
+            </a>
+        </div>
+        <p>Todos los derechos reservados: Armando Valera Paulino</p>
+    </footer>
+
+    <script>
+        const navToggle = document.querySelector('.nav-toggle');
+        const navLinks = document.querySelector('.nav-links');
+
+        navToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('nav-open');
+        });
+    </script>
+</body>
+</html>
